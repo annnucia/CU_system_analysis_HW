@@ -19,4 +19,4 @@ test
 - Git issue на исправление: [`ISSUE-CHECKOUT-PHONE-VALIDATION-001`](https://github.com/annnucia/CU_system_analysis_HW/issues/1)
 - Критерии приёмки: [ `CHECKOUT-PHONE-ACCEPTANCE-CRITERIA`](https://github.com/annnucia/CU_system_analysis_HW/blob/6d90206dd1d23f4ef861f6d7868c4dc9cc1c0e54/CHECKOUT-PHONE-ACCEPTANCE-CRITERIA.md)
 - Оценка остаточного риска: [ `CHECKOUT-PHONE-RESIDUAL-RISK`](https://github.com/annnucia/CU_system_analysis_HW/blob/dde24bc423f04cd3dc2dbcbea0b569104c41ba63/CHECKOUT-PHONE-RESIDUAL-RISK.md)
-- Скриншоты проблемы: [`artifacts`](https://git.culab.ru/a.belyakova/cu_system_analysis/-/tree/a9e3edf808b8f49cdbaa38e26846ec9c7de28c4c/artifacts)
+- Скриншоты проблемы: [`artifacts`](https://github.com/annnucia/CU_system_analysis_HW/tree/ccbf6f3aa7ebfd48443c38a17eb0a712cb207dd8/artifacts)
